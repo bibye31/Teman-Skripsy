@@ -7,9 +7,7 @@ Website statis siap deploy ke Vercel.
 - `index.html` untuk struktur halaman.
 - `styles.css` untuk tampilan.
 - `script.js` untuk link WhatsApp otomatis per paket.
-- `assets/logo.jpeg` untuk logo Teman Skripsy.
-- `assets/price-list.jpeg` untuk visual referensi dari price list.
-- `assets/package-list.jpeg` untuk referensi paket bundling.
+- Logo sudah ditanam langsung di `index.html`, jadi tidak perlu upload folder gambar terpisah.
 
 ## Deploy gratis di Vercel
 
